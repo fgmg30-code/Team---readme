@@ -1,6 +1,7 @@
 # Team
 ## About
-This repository is for our branching and merge conflict activities
+This repository is for our branching and merge conflict activities.
+We are Grade 9 students studying at PSHS-SRC.
 ## Members
 | Name                       |Role       | Usernames     |
 |----------------------------|-----------|---------------|
