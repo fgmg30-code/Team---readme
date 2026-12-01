@@ -31,5 +31,3 @@ docs/goals
 - Github
 - VS Code
 - Discord
-=======
- 
