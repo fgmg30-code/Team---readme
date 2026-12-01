@@ -17,3 +17,8 @@ We are Grade 9 students studying at PSHS-SRC. This repository is for our branchi
 ## Helpful Learning Resources
 - Git docs: https://git-scm.com/doc
 - GitHub Skills: https://skills.github.com
+
+## Goals
+- Learn how to use branches and pull requests
+- Practice resolving merge conflicts
+- Collaborate with my partner on GitHub
