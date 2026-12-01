@@ -31,3 +31,10 @@ docs/goals
 - Github
 - VS Code
 - Discord
+=======
+## Meeting Schedule
+| Day | Time |
+|-----|------|
+| Friday | 4:00 PM |
+| Saturday | 1:00 PM |
+ 
