@@ -27,6 +27,11 @@ docs/goals
 | Freya Gabrielle M. Gayatin | Student A | [fgmg30-code] |
 | Ruzelle Joy T. Barluado    | Student B | [Zy-Ledge]    |
 
+## Tools we Use
+- Github
+- VS Code
+- Discord
+=======
 ## Meeting Schedule
 | Day | Time |
 |-----|------|
